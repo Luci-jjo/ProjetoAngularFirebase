@@ -1,0 +1,74 @@
+* {
+    margin: auto;
+    padding: auto;
+}
+
+
+.c1, .c2 {
+    height: 100%;
+    background-size: 200% auto;
+    background-image: url(https://images.pexels.com/photos/685166/pexels-photo-685166.jpeg);
+    background-position: 0 -100px;
+    background-repeat: no-repeat;
+}
+
+.c1 {
+    background-position: left;
+}
+
+.c2 {
+    background-position: right;
+    display: flex;
+}
+
+.r1 {
+    height: 100%;
+}
+
+.dform {
+    background-color: rgba(0, 0, 0, 0.339);
+    width: 400px;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.btt {
+    width: 50%;
+    display: block;
+    margin: auto;
+}
+
+.tb {
+    --background: none;
+}
+
+.title {
+    text-align: center;
+}
+
+ion-header {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.381);
+}
+
+.inp {
+    --height: auto;
+}
+
+.inp:hover, .inp:focus-within {
+    scale: 1.06;
+    transition: 0.3s;
+}
+
+br {
+    height: 20px;
+}
+
+.mbr {
+    height: 5px;
+}
+

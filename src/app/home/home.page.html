@@ -1,6 +1,43 @@
-<ion-content [fullscreen]="true">
 
-    <ion-button color="secondary">Teste</ion-button>
-    
-    
+<ion-header [translucent]="true">
+    <ion-toolbar class="tb">
+        <ion-title class="title">Página de Login</ion-title>
+    </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+    <ion-row class="r1">
+
+        <ion-col size="6" class="c1"></ion-col>
+        
+        <ion-col size="6" class="c2">
+
+            
+            <form class="dform" action="">
+
+                <h1>Login</h1>
+                <br>
+
+                <ion-input class="inp" type="text" placeholder="Informe seu nome completo" labelPlacement="" required="">Nome</ion-input><br>
+                <ion-input class="inp" type="email" placeholder="Example@gmail.com" labelPlacement="" required="" minlength="3">Email</ion-input><br>
+                <ion-input class="inp" type="password"  placeholder="********" labelPlacement="" required="" minlength="8">Senha</ion-input><br>
+                <ion-input class="inp" type="password"  placeholder="********" labelPlacement="" required="" minlength="8">Confirmar senha</ion-input><br class="mbr">
+
+                <ion-button class="btt" type="submit">Acessar</ion-button>
+
+             </form> 
+             <!-- Eu queria fazer melhor a verificação do login, na parte de
+               validação das senhas, mas n entendi direito o typescript, depois vou pesquisar mais -->
+            
+
+        </ion-col>
+
+    </ion-row>
+
 </ion-content>
+
+    <ion-footer>
+        
+    </ion-footer>
+
+

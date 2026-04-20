@@ -12,8 +12,9 @@ import { HomePageRoutingModule } from './home-routing.module';
     CommonModule,
     FormsModule,
     IonicModule,
-    HomePageRoutingModule
+    HomePageRoutingModule,
+    HomePage // IMPORTADO aqui porque ele é Standalone
   ],
-  declarations: [HomePage]
+  declarations: [] // REMOVIDO daqui para evitar o erro NG6008
 })
 export class HomePageModule {}
